@@ -6,14 +6,6 @@ A full-stack AI-powered database querying application.
 - Backend: FastAPI + Pydantic + SQLAlchemy + PostgreSQL + LangChain + Qdrant + vector search and agent workflow.
 - AI query pipeline for natural language to SQL, schema awareness, validation, and results.
 
-## Live Deployment
-
-Hosted URL:
-
-- https://talk-to-db-frontend.vercel.app/login
-
----
-
 ## Repo Structure
 
 - `backend/`
